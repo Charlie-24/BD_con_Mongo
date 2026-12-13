@@ -1,0 +1,13 @@
+# Archivos compilados (Maven los vuelve a crear con: mvn package)
+target/
+*.class
+
+# Claves y contraseñas: nunca se suben
+.env
+
+# Configuración del editor y archivos del sistema
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+.DS_Store
